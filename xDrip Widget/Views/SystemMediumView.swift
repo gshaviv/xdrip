@@ -52,7 +52,7 @@ extension XDripWidget.EntryView {
                 Spacer()
            
                 HStack(alignment: .center) {
-                    Text(entry.widgetState.dataSourceDescription)
+                    Text(entry.widgetState.followerPatientName ?? entry.widgetState.dataSourceDescription)
                         .font(.caption).bold()
                         .foregroundStyle(.colorSecondary)
                     
