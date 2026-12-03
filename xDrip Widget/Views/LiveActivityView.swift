@@ -62,6 +62,9 @@ struct LiveActivityWatchSmallView: View {
 
     var body: some View {
         ZStack {
+            // the Smart Stack card is translucent, so draw an opaque background of our own
+            Color.black
+
             GeometryReader { geometry in
                 GlucoseChartView(glucoseChartType: .dynamicIsland, bgReadingValues: state.bgReadingValues, bgReadingDates: state.bgReadingDates, isMgDl: state.isMgDl, urgentLowLimitInMgDl: state.urgentLowLimitInMgDl, lowLimitInMgDl: state.lowLimitInMgDl, highLimitInMgDl: state.highLimitInMgDl, urgentHighLimitInMgDl: state.urgentHighLimitInMgDl, liveActivityType: nil, hoursToShowScalingHours: 1.75, glucoseCircleDiameterScalingHours: nil, overrideChartHeight: max(geometry.size.height, 0), overrideChartWidth: max(geometry.size.width, 0), highContrast: nil)
             }
@@ -90,6 +93,6 @@ struct LiveActivityWatchSmallView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(EdgeInsets(top: 4, leading: 8, bottom: 4, trailing: 0))
         }
-        .activityBackgroundTint(.clear)
+        .activityBackgroundTint(.black)
     }
 }
