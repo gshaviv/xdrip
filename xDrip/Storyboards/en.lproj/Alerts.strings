@@ -6,10 +6,10 @@
 "alerts_snooze_fast_drop_title" = "Fast Drop";
 "alerts_snooze_fast_rise_title" = "Fast Rise";
 "alertssettingsview_screentitle" = "Edit Alarm";
-"alerts_highalerttitle" = "High:";
-"alerts_veryhighalerttitle" = "Very High:";
-"alerts_lowalerttitle" = "Low:";
-"alerts_verylowalerttitle" = "Very Low:";
+"alerts_highalerttitle" = "";
+"alerts_veryhighalerttitle" = "";
+"alerts_lowalerttitle" = "";
+"alerts_verylowalerttitle" = "";
 "alerts_snooze" = "Snooze";
 "alerts_select_snooze_time" = "Select Snooze Time";
 "alerts_missedreadingalerttitle" = "Missed Readings";
